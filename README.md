@@ -6,6 +6,8 @@ This project focuses on data cleaning, preprocessing, exploratory data analysis,
 
 The main goal is to prepare the raw retail transaction data for further analysis by identifying and handling data quality issues, creating useful features, and exploring sales patterns through visualizations.
 
+**What I did:** I did the cleaning, the feature engineering and the exploratory analysis in this notebook.
+
 ## Dataset
 
 The project uses the [UCI Online Retail II Dataset](https://archive.ics.uci.edu/dataset/502/online+retail+ii).
